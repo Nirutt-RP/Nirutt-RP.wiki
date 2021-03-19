@@ -1,5 +1,5 @@
 # Rules
-> Please note that you are required to follow these rules. Failing to do so will result in punishment set by an admin. This can include kicks, timeouts and bans. We recommend that you read these carefully for the enjoyment and longevity of your role-playing experience.
+> Please note that you are required to follow these rules, please don't break them. Failing to do so will result in punishment set by an admin. This can include kicks, timeouts and bans. We recommend that you read these carefully for the enjoyment and longevity of your role-playing experience.
 
 
 ***
@@ -37,7 +37,7 @@
 > 6. Government employees not obeying road laws.
 * Random deathmatch & Vehicle deathmatch
 > 1. Attacking another player/group without any story/roleplaying leading up to it.
-> 2. Attacking another player/group using a Vehicle wit the intent to kill/knock them out without valid reasoning or initiation.
+> 2. Attacking another player/group using a Vehicle with the intent to kill/knock them out without valid reasoning or initiation.
 > 3. Trolling players/groups constantly.
 * New life rule
 > 1. If you are downed and respawn at the hospital your character forgets the immediate events leading up to being down in the current scenario. You may not respawn if you've been advised that EMS (Ambulance) is on the way to your scene.
