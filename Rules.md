@@ -39,3 +39,16 @@
 > 1. Attacking another player/group without any story/roleplaying leading up to it.
 > 2. Attacking another player/group using a Vehicle wit the intent to kill/knock them out without valid reasoning or initiation.
 > 3. Trolling players/groups constantly.
+* New life rule
+> 1. If you are downed and respawn at the hospital your character forgets the immediate events leading up to being down in the current scenario. You may not respawn if you've been advised that EMS (Ambulance) is on the way to your scene.
+> 2. You must try and contact medical help of some sort while incapacitated or ask your friend to get an ambulance in-game.
+* Not valuing life:
+> 1. Not realistically fearing for your life when you are threatened with weapons or severe harm from other means.
+> 2. Having non-spontaneous shoot outs at PD or hospital is not allowed.
+> 3. Antagonising gangs/police or armed individuals for no character reason.
+> 4. Players should not be inserting themselves into ongoing situations or shootouts, between two groups or one group and the police.
+* Criminal activities:
+> 1. They are limited to 4 players maximum at a time.
+> 2. Relaying information to or between characters (lookouts, radio communications) counts you as part of that scenario.
+> 3. Choosing shooters over roleplayers is not acceptable.
+> 4. Whenever characters are brought into police custody, they are not allowed to leave the cells until told to do so. (As technically you are locked in that cell)
