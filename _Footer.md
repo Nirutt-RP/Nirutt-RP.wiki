@@ -1,1 +1,1 @@
-.
+`Server Status: Online` `Max Slots: 48` `Private`
