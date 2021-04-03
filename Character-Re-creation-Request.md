@@ -1,0 +1,2 @@
+# Character Re-creation Request
+Contact an admin if you wish to delete your character and create a new one. At the moment we only allow one character per account. But if you feel that your character has died off in a reasonable way then just let us know.
