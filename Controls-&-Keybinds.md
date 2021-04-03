@@ -4,39 +4,92 @@
 
 ### General keybindings
 
-`F1` Open phone GUI.
+`F1` - PHONE
 
-`F2` Open inventory.
+`F2` -INVENTORY
 
-`F3` Open animations GUI. (For admins, this also opens the admin tab.
+`F3` - ANIMATIONS
 
-`F6` Open job GUI.
+`F3` - Policebuddy
 
-`E` Interact.
+`F6` - JOB MENU
 
-### In vehicles
+`F7` - INVOICE MENU
 
-`K` Activate/Deactivate seatbelt.
+`F10` - PLAYER MENU
 
-`Arrow-left` Left indicator.
+`DEL KEY` - Cloth 'n' Prop
 
-`Arrow-right` Right indicator.
+`MENU HOME KEY` - TAXI MENU
 
-`Arrow-down` Hazard indicator.
+`/engine` - ENGINE on/off
 
-`H` Headlights.
+`Y` - EMERGENCY LIGHTS
 
-`E` Horn/Siren.
+`Alt` - TOGGLE SIRENS
 
-`Hold-E` Fuel a car at the gas station. (Car must be next to it)
+`/mdt` - Police CAD
 
-### Actions
-`Activate lockpick within the inventory next to a car` Starts car-lockpicking.
+`U` - LOCK/ UNLOCK CAR
 
-### Miscellaneous
-`T` General text-chat
+`B` - Point
 
-`N` Push-to-talk default voice chat.
+`/twt` - TWITTER
+
+`/trev` - FOR ANON /lamar - FOR ANON
+
+`/ad` - FOR TAXI ADVERTS
+
+`/driver` - SWITCH CAR SEATS
+
+`/hood` - POP HOOD OF CAR
+
+`/trunk` - POP TRUNK OF CAR
+
+`/getout` if stuck in trunk
+
+`/puton` - put on and take off clothes
+
+`/ooc` - OUT OF CHARACTER CHAT
+
+`X` - Hands up
+
+`/eup for police uniforms` (Not working yet)
+
+`Backspace` (In Car) - Car Hazards
+
+`Right / Left arrow indicators`
+
+`G (In Car)` - Glovebox
+
+`DELETE KEY` - Medical Outfits (may not work yet)
+
+`U` - Lock / Unlock Car
+
+`Y` Trunk inventory (may not work yet)
+
+`/carry` to carry someone next to you
+
+`/piggyback`
+
+`/smoke`
+
+`/wank`
+
+`/transfervehicle` id plate
+
+`/dance1`
+
+`/dance2`
 
 
+`/twt` = twitter
 
+`/web` = darkweb
+
+`Ctrl+shift+X` pulls up the speedgun in the cop cars
+
+`/hud`
+`/id`
+
+`/business`
